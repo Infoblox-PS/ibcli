@@ -73,7 +73,7 @@ dev = [
     "ruff>=0.4",
 ]
 lint = [
-    "pymarkdownlnt>=0.9",
+    "pymarkdownlnt>=0.9.43",
 ]
 # Zensical builds the documentation site. It used to sit in `[project]`
 # dependencies so the docs CI job could reach it with `--only main`, which
